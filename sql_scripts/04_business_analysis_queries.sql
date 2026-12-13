@@ -226,12 +226,7 @@ HAVING
 ORDER BY SUM(amount_usd) DESC;
 
 ### Phase 6: Documentation & GitHub Portfolio Presentation
-
-Jab saari 15 queries sahi se run ho jayein, to apni repository ko recruiters ke liye ready karo:
-
-* **Clean Code Comments:** Har query ke upar ek clear comment likho (jaise `/* Question 1: Total unique startups and cities */`).
-* **Visual Proof:** Apne top 4–5 query outputs ke clean screenshots lo taaki documentation mein laga sako.
-* **Structured `README.md`:** Apne GitHub repo mein 4 main sections daalo:
+    
 1. **Project Objective:** Project ka main goal kya tha.
 2. **Database Schema:** Kaise ek flat CSV file ko 3 relational tables mein badla.
 3. **Data Cleaning Steps:** Dirty data ko kaise clean aur standardize kiya.
