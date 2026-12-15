@@ -1,3 +1,5 @@
+-- Active: 1792285929382@@127.0.0.1@3306@startup_ecosystem_db
+
 -- =========================================================================
 -- Level 1: Basic Filtering & Aggregation (Phase 4 — Module 1 + Module 3 Basics)
 -- =========================================================================
@@ -300,4 +302,3 @@ UPDATE raw_startup_funding s
 SET deal_date = STR_TO_DATE(deal_date, '%d/%m/%Y')
 WHERE deal_date LIKE '%/%/%';
 */
-
