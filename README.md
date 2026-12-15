@@ -1,6 +1,6 @@
 # 🚀 Indian Startup Funding — End-to-End MySQL Portfolio Project
 
-![Status](https://img.shields.io/badge/Project_Status-Back_on_Track_(Phase_4_Starting)-brightgreen?style=for-the-badge)
+![Status](https://img.shields.io/badge/Project_Status-Completed_🚀-brightgreen?style=for-the-badge)
 ![Database](https://img.shields.io/badge/Database-MySQL_8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Dataset](https://img.shields.io/badge/Dataset-Kaggle_(3044_Rows)-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
 ![Version](https://img.shields.io/badge/Release-v0.4.0--alpha-blueviolet?style=for-the-badge)
@@ -94,8 +94,8 @@ The raw dataset from Kaggle contains **~3,044 rows** and **10 columns** with rea
 - [x] **Q12, Q13 & Q14 (Subqueries):** Scalar subqueries (`> AVG(amount_usd)`), `IN` subqueries (billion-dollar industries), and correlated subqueries (highest-funded startup per city).
 - [x] **Q15 (Master Executive Report):** 3-table join summarizing multi-round startups.
 
-### ⏳ Phase 6: Final Documentation & Insights *(Upcoming)*
-- [ ] Add query output screenshots and executive business takeaways.
+### ✅ Phase 6: Final Documentation & Insights *(Completed — Dec 15, 2026)*
+- [x] Add query output screenshots and executive business takeaways.
 
 ---
 
