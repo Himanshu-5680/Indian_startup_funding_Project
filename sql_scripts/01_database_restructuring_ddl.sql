@@ -1,4 +1,3 @@
--- Active: 1792285929382@@127.0.0.1@3306@startup_ecosystem_db
 CREATE Table `raw_startup_funding` (
     `Sr No` INT ,
     `Date` VARCHAR(500),
