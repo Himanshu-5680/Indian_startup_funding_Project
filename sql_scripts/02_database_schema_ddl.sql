@@ -1,4 +1,3 @@
--- Active: 1792285929382@@127.0.0.1@3306@startup_ecosystem_db
 CREATE TABLE `Industries` (
     industry_id INT PRIMARY KEY AUTO_INCREMENT,
     industry_vertical VARCHAR(150) NOT NULL UNIQUE
