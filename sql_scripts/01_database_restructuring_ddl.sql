@@ -50,4 +50,5 @@ RENAME COLUMN `City  Location` TO `city`,
 RENAME COLUMN `Investors Name` TO `investors_name`,
 RENAME COLUMN `InvestmentnType` TO `investment_type`,
 RENAME COLUMN `Amount in USD` TO `amount_usd`;
+
 SELECT * FROM raw_startup_funding LIMIT 10;
