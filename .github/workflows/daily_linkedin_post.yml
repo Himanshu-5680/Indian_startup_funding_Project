@@ -1,0 +1,59 @@
+name: Daily LinkedIn SQL Project Post
+
+on:
+  schedule:
+    # Runs daily at 03:00 UTC = 08:30 AM IST
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run mode (test = sample post, next = next scheduled day, dry_run = preview only)"
+        required: true
+        default: "test"
+        type: choice
+        options:
+          - test
+          - next
+          - dry_run
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r linkedin_automation/requirements.txt
+
+      - name: Publish LinkedIn post
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ "$MODE" = "test" ]; then
+            python linkedin_automation/post_to_linkedin.py --test
+          elif [ "$MODE" = "dry_run" ]; then
+            python linkedin_automation/post_to_linkedin.py --test --dry-run
+          else
+            python linkedin_automation/post_to_linkedin.py
+          fi
+
+      - name: Commit updated state.json
+        run: |
+          if ! git diff --quiet linkedin_automation/state.json; then
+            git config user.name "Himanshu-5680"
+            git config user.email "Himanshupathakhimanshu@gmail.com"
+            git add linkedin_automation/state.json
+            git commit -m "chore(linkedin): advance daily post state" -m "Co-authored-by: pavitra-prabhakar <Himanshupathakhimanshu@gmail.com>" -m "Co-authored-by: vectornomadhp88 <himanshupc88@gmail.com>"
+            git push
+          fi
