@@ -1,5 +1,7 @@
 {
-  "next_day": 1,
-  "posted_days": [],
-  "last_post_urn": null
+  "next_day": 2,
+  "posted_days": [
+    1
+  ],
+  "last_post_urn": "urn:li:share:7539199999293734912"
 }
