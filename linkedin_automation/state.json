@@ -1,11 +1,12 @@
 {
-  "next_day": 6,
+  "next_day": 7,
   "posted_days": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
-  "last_post_urn": "urn:li:share:7540343189535354880"
+  "last_post_urn": "urn:li:share:7540722655088521216"
 }
